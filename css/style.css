@@ -1,0 +1,16 @@
+/*=============================================
+Estilos de la app de notas
+=============================================*/
+
+body{
+	background:#f4f6f9;
+	padding-top:30px;
+}
+
+h1{
+	margin-bottom:20px;
+}
+
+.nota .panel-heading strong{
+	font-size:16px;
+}
