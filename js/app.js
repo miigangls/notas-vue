@@ -13,7 +13,8 @@ new Vue({
 			titulo: '',
 			contenido: ''
 		},
-		editando: false
+		editando: false,
+		busqueda: ''
 	},
 
 	ready: function(){
