@@ -49,6 +49,9 @@
 						</div>
 					</div>
 					<div class="panel-body">{{ nota.contenido }}</div>
+					<div class="panel-footer text-muted">
+						<small>Creada el {{ nota.creada | fecha }}</small>
+					</div>
 				</div>
 
 				<p class="text-muted" v-if="notas.length === 0">No hay notas todavía, crea la primera.</p>

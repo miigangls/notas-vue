@@ -2,6 +2,22 @@
 App de notas con Vue 1.0
 =============================================*/
 
+// Formatea la fecha como dd/mm/aaaa
+Vue.filter('fecha', function(valor){
+
+	if(!valor){
+		return '';
+	}
+
+	var fecha = new Date(valor.replace(' ', 'T'));
+
+	var dia = ('0' + fecha.getDate()).slice(-2);
+	var mes = ('0' + (fecha.getMonth() + 1)).slice(-2);
+
+	return dia + '/' + mes + '/' + fecha.getFullYear();
+
+});
+
 new Vue({
 
 	el: '#app',
